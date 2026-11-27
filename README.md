@@ -1,13 +1,13 @@
 <!-- Header -->
 <div align="center">
-  <img width="2000" height="500" alt="WyattAIBanner" src="https://github.com/user-attachments/assets/df7cd353-54f1-4ba1-8d8d-6c41572f4cd3" />
+  <img width="2000" height="500" alt="wyattBanner" src="https://github.com/user-attachments/assets/631c2067-8b13-4191-812e-7236a2033251" />
   <h3>House Pricing AI Model</h3>
 </div>
 
 <!-- Links -->
 <div align="center">
-  <a href="./Datasets" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Datasets-wyatt?style=for-the-badge&logo=github&logoColor=%2300b7ff&color=%23ffffff"></a>
-  <a href="./wyatt.ipynb" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/wyatt.ipynb-wyatt?style=for-the-badge&logo=google%20colab&logoColor=%2300b7ff&color=%23ffffff"></a>
+  <a href="./Datasets" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/datasets-wyatt?style=for-the-badge&logo=github&logoColor=%235170ff&color=%23ffffff"></a>
+  <a href="./wyatt.ipynb" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/wyatt.ipynb-wyatt?style=for-the-badge&logo=google%20colab&logoColor=%235170ff&color=%23ffffff"></a>
 </div>
 
 <!-- Divider -->
@@ -38,7 +38,9 @@ sample = pd.DataFrame({
     "Garage": [2]
 })
 
-# Printing
+# Printing<img width="2000" height="500" alt="wyattBanner" src="https://github.com/user-attachments/assets/170eab98-0118-414e-8b5a-5c8ac27406e1" />
+<img width="2000" height="500" alt="wyattBanner" src="https://github.com/user-attachments/assets/e83cf370-a74c-48b8-bf64-ec3036d6aa22" />
+
 predicted_price = model.predict(sample)
 print(f"\nPredicted Price for Sample House: ${predicted_price[0]:,.2f}")
 ```
@@ -47,5 +49,6 @@ print(f"\nPredicted Price for Sample House: ${predicted_price[0]:,.2f}")
 
 <!-- Footer -->
 <div align="center">
-  Independence DSAI 2025-26
+  <a href="https://www.linkedin.com/company/banu-engineering" target="_blank"><img width="1128" height="191" alt="banuRepoSignature" src="https://github.com/user-attachments/assets/62af2c70-517b-4c60-91ed-558b6188b5d1" /></a>
+
 </div>
